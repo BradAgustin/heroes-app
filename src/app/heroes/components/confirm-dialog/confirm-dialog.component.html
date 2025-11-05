@@ -1,0 +1,9 @@
+<h1 mat-dialog-title>¿Esta seguro de eliminar a {{ data.superhero }}?</h1>
+<div mat-dialog-content>
+  <p>Este proceso no es reversible...</p>
+</div>
+<div mat-dialog-actions>
+  <button mat-button (click)="onNoClick()">No gracias</button>
+  <span class="spacer"></span>
+  <button mat-button color="primary" (click)="onConfirm()" cdkFocusInitial>Ok</button>
+</div>
